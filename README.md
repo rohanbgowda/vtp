@@ -1,4 +1,4 @@
-I successfully completed a **10-day Vocational Training Program at SJB Institute of Technology (SJBIT)**, focused on **Data Structures and Algorithms (DSA) using Java**.
+I successfully completed a **10-day Vocational Training Program at SJB Institute of Technology (SJBIT)**, focused on **Data Structures and Algorithms (DSA) using Java & C++**.
 
 During the program, I strengthened my understanding of core DSA concepts, problem-solving techniques, and Java programming. The training included hands-on coding sessions and practical exercises that helped me improve my logical thinking and approach problems more efficiently.
 
